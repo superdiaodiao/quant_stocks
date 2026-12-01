@@ -1,0 +1,1336 @@
+{
+  "data_release": {
+    "archive_sha256": "d992c649be8f21d3d8d1f17be9b67d9336f787b81c734e7d6680670d748dd1b8",
+    "manifest_sha256": "471c477546f23c30de8110ecf7da86e0d2c96223fc1f26f77a1dd274332df186",
+    "tag": "data-2026-07-24"
+  },
+  "inputs": {
+    "quarterly.csv": "d09a0c58a7b891f8b7968efa331a92c027bd2a9627d57ac04a74262cc6302543",
+    "universe.csv": "48ccb421a1b87c545c02499ca4acb6c73d05638c0fbb6eaaa4d84b9b46a2eaf8"
+  },
+  "panel_excluded": {
+    "AACG": "non-common in the data release's listing records",
+    "ACCV": "fewer than 150 sessions in the panel window",
+    "ADBT": "fewer than 150 sessions in the panel window",
+    "ADRX": "fewer than 150 sessions in the panel window",
+    "AIAI": "fewer than 150 sessions in the panel window",
+    "AIOK": "fewer than 150 sessions in the panel window",
+    "AMRO": "fewer than 150 sessions in the panel window",
+    "AMSS": "fewer than 150 sessions in the panel window",
+    "ANT": "fewer than 150 sessions in the panel window",
+    "APMD": "fewer than 150 sessions in the panel window",
+    "APXC": "fewer than 150 sessions in the panel window",
+    "ASPE": "fewer than 150 sessions in the panel window",
+    "ATTO": "fewer than 150 sessions in the panel window",
+    "AVLN": "fewer than 150 sessions in the panel window",
+    "BANX": "non-common in the data release's listing records",
+    "BBTX": "fewer than 150 sessions in the panel window",
+    "BCIC": "non-common in the data release's listing records",
+    "BIOT": "non-common in the data release's listing records",
+    "BKYI": "fewer than 150 sessions in the panel window",
+    "BLSM": "fewer than 150 sessions in the panel window",
+    "BRVE": "fewer than 150 sessions in the panel window",
+    "BSP": "fewer than 150 sessions in the panel window",
+    "CBRS": "fewer than 150 sessions in the panel window",
+    "CHWM": "fewer than 150 sessions in the panel window",
+    "CIRC": "non-common in the data release's listing records",
+    "CLBK": "fewer than 150 sessions in the panel window",
+    "CLYD": "fewer than 150 sessions in the panel window",
+    "CNXU": "fewer than 150 sessions in the panel window",
+    "COAG": "fewer than 150 sessions in the panel window",
+    "CPZ": "non-common in the data release's listing records",
+    "CRTO": "fewer than 150 sessions in the panel window",
+    "CTY": "fewer than 150 sessions in the panel window",
+    "CZZL": "fewer than 150 sessions in the panel window",
+    "DAVI": "fewer than 150 sessions in the panel window",
+    "DSC": "fewer than 150 sessions in the panel window",
+    "DXR": "non-common in the data release's listing records",
+    "ENRD": "fewer than 150 sessions in the panel window",
+    "ETRA": "fewer than 150 sessions in the panel window",
+    "EVO": "non-common in the data release's listing records",
+    "EXYN": "fewer than 150 sessions in the panel window",
+    "FBDT": "fewer than 150 sessions in the panel window",
+    "FCNCP": "non-common in the data release's listing records",
+    "FISN": "fewer than 150 sessions in the panel window",
+    "FOCL": "non-common in the data release's listing records",
+    "FRBT": "fewer than 150 sessions in the panel window",
+    "FRTT": "fewer than 150 sessions in the panel window",
+    "FRVO": "fewer than 150 sessions in the panel window",
+    "FUND": "non-common in the data release's listing records",
+    "GBC": "fewer than 150 sessions in the panel window",
+    "GECC": "non-common in the data release's listing records",
+    "GIXI": "fewer than 150 sessions in the panel window",
+    "GYGY": "fewer than 150 sessions in the panel window",
+    "HONA": "fewer than 150 sessions in the panel window",
+    "HOVNP": "non-common in the data release's listing records",
+    "IAM": "fewer than 150 sessions in the panel window",
+    "INIO": "fewer than 150 sessions in the panel window",
+    "IOND": "fewer than 150 sessions in the panel window",
+    "IQMX": "fewer than 150 sessions in the panel window",
+    "ITG": "fewer than 150 sessions in the panel window",
+    "KARD": "fewer than 150 sessions in the panel window",
+    "LFTO": "fewer than 150 sessions in the panel window",
+    "LIME": "fewer than 150 sessions in the panel window",
+    "LTGO": "fewer than 150 sessions in the panel window",
+    "LYCA": "fewer than 150 sessions in the panel window",
+    "MFP": "fewer than 150 sessions in the panel window",
+    "MNSBP": "non-common in the data release's listing records",
+    "MOBI": "fewer than 150 sessions in the panel window",
+    "MWC": "fewer than 150 sessions in the panel window",
+    "NARA": "fewer than 150 sessions in the panel window",
+    "OBX": "fewer than 150 sessions in the panel window",
+    "OCCI": "non-common in the data release's listing records",
+    "OCTV": "fewer than 150 sessions in the panel window",
+    "ODTX": "fewer than 150 sessions in the panel window",
+    "OFS": "non-common in the data release's listing records",
+    "OIG": "fewer than 150 sessions in the panel window",
+    "OPAD": "fewer than 150 sessions in the panel window",
+    "OPI": "fewer than 150 sessions in the panel window",
+    "OXSQ": "non-common in the data release's listing records",
+    "PBLS": "fewer than 150 sessions in the panel window",
+    "POM": "fewer than 150 sessions in the panel window",
+    "QH": "fewer than 150 sessions in the panel window",
+    "QMLS": "fewer than 150 sessions in the panel window",
+    "QNT": "fewer than 150 sessions in the panel window",
+    "QQQX": "non-common in the data release's listing records",
+    "QVCG": "fewer than 150 sessions in the panel window",
+    "RAND": "non-common in the data release's listing records",
+    "RBKB": "fewer than 150 sessions in the panel window",
+    "RTSN": "fewer than 150 sessions in the panel window",
+    "RZAI": "fewer than 150 sessions in the panel window",
+    "SCTX": "fewer than 150 sessions in the panel window",
+    "SGLD": "fewer than 150 sessions in the panel window",
+    "SKHY": "fewer than 150 sessions in the panel window",
+    "SPCX": "fewer than 150 sessions in the panel window",
+    "SPTX": "fewer than 150 sessions in the panel window",
+    "SUJA": "fewer than 150 sessions in the panel window",
+    "TCPC": "non-common in the data release's listing records",
+    "TDTH": "fewer than 150 sessions in the panel window",
+    "TRXB": "fewer than 150 sessions in the panel window",
+    "VCRE": "fewer than 150 sessions in the panel window",
+    "VOGX": "fewer than 150 sessions in the panel window",
+    "WHF": "non-common in the data release's listing records",
+    "WORX": "fewer than 150 sessions in the panel window",
+    "WWB": "fewer than 150 sessions in the panel window",
+    "ZYN": "non-common in the data release's listing records"
+  },
+  "pool": [
+    "NVDA",
+    "MU",
+    "AMD",
+    "AAPL",
+    "TSLA",
+    "MSFT",
+    "META",
+    "SNDK",
+    "AMZN",
+    "INTC",
+    "GOOGL",
+    "AVGO",
+    "GOOG",
+    "MRVL",
+    "PLTR",
+    "LITE",
+    "NBIS",
+    "STX",
+    "CRWV",
+    "AMAT",
+    "MRNA",
+    "WDC",
+    "LRCX",
+    "MSTR",
+    "WMT",
+    "NFLX",
+    "COST",
+    "ASML",
+    "CRWD",
+    "PANW",
+    "TXN",
+    "CSCO",
+    "QCOM",
+    "KLAC",
+    "HOOD",
+    "ADI",
+    "IREN",
+    "CRDO",
+    "PEP",
+    "APP",
+    "SMCI",
+    "COIN",
+    "ALAB",
+    "SHOP",
+    "ARM",
+    "AMGN",
+    "BKNG",
+    "MPWR",
+    "INTU",
+    "NXPI",
+    "LIN",
+    "RKLB",
+    "TER",
+    "ADBE",
+    "MELI",
+    "CEG",
+    "TMUS",
+    "GILD",
+    "ISRG",
+    "SNPS",
+    "DASH",
+    "AAOI",
+    "AAL",
+    "SBUX",
+    "DDOG",
+    "ON",
+    "MCHP",
+    "CDNS",
+    "SOFI",
+    "CMCSA",
+    "VRTX",
+    "ABNB",
+    "OKTA",
+    "NTRA",
+    "FTNT",
+    "REGN",
+    "ASTS",
+    "ADP",
+    "EQIX",
+    "HLT",
+    "MAR",
+    "GM",
+    "CME",
+    "ZS",
+    "HON",
+    "PYPL",
+    "AXTI",
+    "TTWO",
+    "KMB",
+    "ILMN",
+    "WULF",
+    "UAL",
+    "TEAM",
+    "AKAM",
+    "ORLY",
+    "CSX",
+    "MDB",
+    "TSEM",
+    "ROST",
+    "MDLZ"
+  ],
+  "price_coverage": 1.0,
+  "price_download": {
+    "counts": {
+      "updated": 3156
+    },
+    "failed": {},
+    "no_data": []
+  },
+  "price_gate": {
+    "halted_near_pool": [],
+    "pool_floor": 474896447.77,
+    "unfetched_stored_liquidity": {}
+  },
+  "runtime_environment": {
+    "exchange_calendars": "4.13.4",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "python": "3.12.16"
+  },
+  "sec_freshness": {
+    "AAL": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-22",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-22",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "AAOI": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-05",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-05",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "AAPL": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-03",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-03",
+        "form": "10-K",
+        "period": "2026-09-26"
+      }
+    },
+    "ABNB": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-05",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-05",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "ADBE": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-09-22",
+      "edgar_latest_periodic": {
+        "filed": "2026-09-22",
+        "form": "10-Q",
+        "period": "2026-08-28"
+      }
+    },
+    "ADI": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-24",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-24",
+        "form": "10-K",
+        "period": "2026-10-31"
+      }
+    },
+    "ADP": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-30",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-30",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "AKAM": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-06",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-06",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "ALAB": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-04",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-04",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "AMAT": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-08-20",
+      "edgar_latest_periodic": {
+        "filed": "2026-08-20",
+        "form": "10-Q",
+        "period": "2026-07-26"
+      }
+    },
+    "AMD": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-04",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-04",
+        "form": "10-Q",
+        "period": "2026-09-26"
+      }
+    },
+    "AMGN": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-04",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-04",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "AMZN": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-30",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-30",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "APP": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-04",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-04",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "ARM": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": null,
+      "edgar_latest_periodic": null
+    },
+    "ASML": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": null,
+      "edgar_latest_periodic": null
+    },
+    "ASTS": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-09",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-09",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "AVGO": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-09-10",
+      "edgar_latest_periodic": {
+        "filed": "2026-09-10",
+        "form": "10-Q",
+        "period": "2026-08-02"
+      }
+    },
+    "AXTI": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-12",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "BKNG": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-03",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-03",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "CDNS": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-28",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-28",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "CEG": {
+      "companyfacts_behind_edgar": true,
+      "companyfacts_latest_available": "2026-08-06",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-09",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "CMCSA": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-22",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-22",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "CME": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-23",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-23",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "COIN": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-29",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-29",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "COST": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-07",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-07",
+        "form": "10-K",
+        "period": "2026-08-30"
+      }
+    },
+    "CRDO": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-09-02",
+      "edgar_latest_periodic": {
+        "filed": "2026-09-02",
+        "form": "10-Q",
+        "period": "2026-08-01"
+      }
+    },
+    "CRWD": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-23",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-23",
+        "form": "10-Q",
+        "period": "2026-10-31"
+      }
+    },
+    "CRWV": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-12",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-12",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "CSCO": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-17",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-17",
+        "form": "10-Q",
+        "period": "2026-10-24"
+      }
+    },
+    "CSX": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-21",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-21",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "DASH": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-30",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-30",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "DDOG": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-04",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-04",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "EQIX": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-28",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-28",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "FTNT": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-30",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-30",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "GILD": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-30",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-30",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "GM": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-20",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-20",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "GOOG": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-29",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-29",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "GOOGL": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-29",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-29",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "HLT": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-27",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-27",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "HON": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-22",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-22",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "HOOD": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-28",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-28",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "ILMN": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-30",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-30",
+        "form": "10-Q",
+        "period": "2026-09-27"
+      }
+    },
+    "INTC": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-30",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-30",
+        "form": "10-Q",
+        "period": "2026-09-26"
+      }
+    },
+    "INTU": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-19",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-19",
+        "form": "10-Q",
+        "period": "2026-10-31"
+      }
+    },
+    "IREN": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-05",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-05",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "ISRG": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-21",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-21",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "KLAC": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-29",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-29",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "KMB": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-05",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-05",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "LIN": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-29",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-29",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "LITE": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-03",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-03",
+        "form": "10-Q",
+        "period": "2026-09-26"
+      }
+    },
+    "LRCX": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-22",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-22",
+        "form": "10-Q",
+        "period": "2026-09-27"
+      }
+    },
+    "MAR": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-02",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-02",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "MCHP": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-05",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-05",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "MDB": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-09-01",
+      "edgar_latest_periodic": {
+        "filed": "2026-09-01",
+        "form": "10-Q",
+        "period": "2026-07-31"
+      }
+    },
+    "MDLZ": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-29",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-29",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "MELI": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-05",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-05",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "META": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-22",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-22",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "MPWR": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-03",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-03",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "MRNA": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-06",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-06",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "MRVL": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-08-28",
+      "edgar_latest_periodic": {
+        "filed": "2026-08-28",
+        "form": "10-Q",
+        "period": "2026-08-01"
+      }
+    },
+    "MSFT": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-28",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-28",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "MSTR": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-02",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-02",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "MU": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-09",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-09",
+        "form": "10-K",
+        "period": "2026-09-03"
+      }
+    },
+    "NBIS": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": null,
+      "edgar_latest_periodic": null
+    },
+    "NFLX": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-21",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-21",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "NTRA": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-05",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-05",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "NVDA": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-08-26",
+      "edgar_latest_periodic": {
+        "filed": "2026-08-26",
+        "form": "10-Q",
+        "period": "2026-07-26"
+      }
+    },
+    "NXPI": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-27",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-27",
+        "form": "10-Q",
+        "period": "2026-09-27"
+      }
+    },
+    "OKTA": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-08-27",
+      "edgar_latest_periodic": {
+        "filed": "2026-08-27",
+        "form": "10-Q",
+        "period": "2026-07-31"
+      }
+    },
+    "ON": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-02",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-02",
+        "form": "10-Q",
+        "period": "2026-10-02"
+      }
+    },
+    "ORLY": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-06",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-06",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "PANW": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-19",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-19",
+        "form": "10-Q",
+        "period": "2026-10-31"
+      }
+    },
+    "PEP": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-08",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-08",
+        "form": "10-Q",
+        "period": "2026-09-05"
+      }
+    },
+    "PLTR": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-03",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-03",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "PYPL": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-27",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-27",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "QCOM": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-04",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-04",
+        "form": "10-K",
+        "period": "2026-09-27"
+      }
+    },
+    "REGN": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-30",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-30",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "RKLB": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-09",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-09",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "ROST": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-09-01",
+      "edgar_latest_periodic": {
+        "filed": "2026-09-01",
+        "form": "10-Q",
+        "period": "2026-08-01"
+      }
+    },
+    "SBUX": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-12",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-12",
+        "form": "10-K",
+        "period": "2026-09-27"
+      }
+    },
+    "SHOP": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-03",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-03",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "SMCI": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-06",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-06",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "SNDK": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-30",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-30",
+        "form": "10-Q",
+        "period": "2026-10-02"
+      }
+    },
+    "SNPS": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-08-26",
+      "edgar_latest_periodic": {
+        "filed": "2026-08-26",
+        "form": "10-Q",
+        "period": "2026-07-31"
+      }
+    },
+    "SOFI": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-05",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-05",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "STX": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-29",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-29",
+        "form": "10-Q",
+        "period": "2026-10-02"
+      }
+    },
+    "TEAM": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-06",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-06",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "TER": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-30",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-30",
+        "form": "10-Q",
+        "period": "2026-09-27"
+      }
+    },
+    "TMUS": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-28",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-28",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "TSEM": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": null,
+      "edgar_latest_periodic": null
+    },
+    "TSLA": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-22",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-22",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "TTWO": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-09",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-09",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "TXN": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-23",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-23",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "UAL": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-21",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-21",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "VRTX": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-03",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-03",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "WDC": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-10-23",
+      "edgar_latest_periodic": {
+        "filed": "2026-10-23",
+        "form": "10-Q",
+        "period": "2026-10-02"
+      }
+    },
+    "WMT": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-30",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-30",
+        "form": "10-Q",
+        "period": "2026-10-31"
+      }
+    },
+    "WULF": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-11-06",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-06",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      }
+    },
+    "ZS": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-09-03",
+      "edgar_latest_periodic": {
+        "filed": "2026-09-03",
+        "form": "10-K",
+        "period": "2026-07-31"
+      }
+    }
+  },
+  "sec_refresh_failures": {
+    "ASML": "no_sec_fundamentals"
+  },
+  "sec_unmapped": [],
+  "signal_date": "2026-11-30",
+  "sue": {
+    "AAL": -0.4008157127549657,
+    "AAOI": 0.3992522724754518,
+    "AAPL": 0.5469255923597366,
+    "ABNB": 0.45065620345358043,
+    "ADBE": 0.14424170056290936,
+    "ADI": 2.8158958626075044,
+    "ADP": 5.999290824044408,
+    "AKAM": -0.4402454421810871,
+    "ALAB": 1.9374084895616788,
+    "AMD": 2.5517569346258044,
+    "AMGN": 1.0427563854268438,
+    "AMZN": -0.03629307600641878,
+    "APP": 6.084070572440092,
+    "ASTS": -0.12826085723558858,
+    "AVGO": 2.587410922342384,
+    "AXTI": 3.5126574003570106,
+    "BKNG": -0.0511729761050153,
+    "CDNS": 0.032948813690259315,
+    "CMCSA": 0.02817921030377574,
+    "CME": 1.2537883871899977,
+    "COIN": 0.23013247266135214,
+    "COST": 5.310097452416601,
+    "CRDO": 1.2848674263338231,
+    "CRWD": 0.46985773618944976,
+    "CRWV": -2.222907758274652,
+    "CSCO": 2.42623248130788,
+    "CSX": 2.207859140467626,
+    "DASH": 1.2854077298859,
+    "DDOG": 2.94251205132008,
+    "EQIX": 0.794559242630733,
+    "FTNT": 1.5498587775132457,
+    "GILD": -0.12023697197556657,
+    "GM": 1.1941753359062737,
+    "GOOG": -0.3142861370534844,
+    "GOOGL": -0.3142861370534844,
+    "HLT": 0.7413486573558138,
+    "HON": -0.7102027863660596,
+    "HOOD": -0.2591915820470098,
+    "ILMN": 0.07738921473470102,
+    "INTC": -0.07034896364557111,
+    "INTU": 1.429571894810802,
+    "IREN": -1.2189588675951122,
+    "ISRG": -6.842323181874511,
+    "KLAC": 3.429239040114731,
+    "KMB": 6.008399792573632,
+    "LIN": -1.4078401571085637,
+    "LITE": 0.13380807933687572,
+    "LRCX": 7.462189873479036,
+    "MAR": 0.3915750451736944,
+    "MCHP": 1.0962793341652934,
+    "MDB": 3.082670382004825,
+    "MDLZ": 0.7757625841825607,
+    "MELI": 0.1464508283633698,
+    "META": 1.0089436584780311,
+    "MPWR": 0.13193447746953824,
+    "MRNA": 0.2501724042708257,
+    "MSFT": 2.1785117900532516,
+    "MSTR": 1.8781317549381857,
+    "MU": 3.926981018970349,
+    "NFLX": 1.6097613060918003,
+    "NTRA": 0.47003855346372,
+    "NXPI": 0.8498003203108493,
+    "ON": 0.15341195042758177,
+    "ORLY": 2.0725876988100946,
+    "PANW": 0.2710094917963569,
+    "PEP": 0.4254538201082314,
+    "PLTR": 2.299201092022824,
+    "PYPL": -0.6976407807848755,
+    "QCOM": 1.4874066425323473,
+    "REGN": 2.7973120205853372,
+    "RKLB": -3.1447445813811603,
+    "ROST": 5.31240725510277,
+    "SBUX": 1.3720037721874878,
+    "SHOP": 0.34035504800991445,
+    "SMCI": 3.440676421968921,
+    "SNDK": 2.611897949186376,
+    "SOFI": 0.6544104431773005,
+    "STX": 5.12110653348787,
+    "TEAM": 1.4020306942333243,
+    "TER": 1.5164932739231385,
+    "TMUS": 1.1066220528417243,
+    "TSLA": -0.3052173581770569,
+    "TTWO": 0.05918102330400104,
+    "TXN": 3.3124748407538616,
+    "UAL": 0.26225081005096407,
+    "VRTX": -0.26161359959375785,
+    "WDC": 0.5954293935643665,
+    "WMT": -0.6689438981447754,
+    "WULF": 3.6024130561106626,
+    "ZS": 0.7537642315619243
+  },
+  "sue_coverage_of_pool": 0.9,
+  "sue_from_older_quarter": [],
+  "sue_missing": {
+    "AMAT": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-08-20",
+      "edgar_latest_periodic": {
+        "filed": "2026-08-20",
+        "form": "10-Q",
+        "period": "2026-07-26"
+      },
+      "latest_available": "2026-08-20",
+      "latest_fiscal_end": "2026-07-26",
+      "reason": "latest_quarter_before_window"
+    },
+    "ARM": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": null,
+      "edgar_latest_periodic": null,
+      "reason": "no_quarterly_net_income"
+    },
+    "ASML": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": null,
+      "detail": "no_sec_fundamentals",
+      "edgar_latest_periodic": null,
+      "reason": "no_sec_financial_data"
+    },
+    "CEG": {
+      "companyfacts_behind_edgar": true,
+      "companyfacts_latest_available": "2026-08-06",
+      "edgar_latest_periodic": {
+        "filed": "2026-11-09",
+        "form": "10-Q",
+        "period": "2026-09-30"
+      },
+      "latest_available": "2026-08-06",
+      "latest_fiscal_end": "2026-06-30",
+      "reason": "latest_quarter_before_window"
+    },
+    "MRVL": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-08-28",
+      "edgar_latest_periodic": {
+        "filed": "2026-08-28",
+        "form": "10-Q",
+        "period": "2026-08-01"
+      },
+      "latest_available": "2026-08-28",
+      "latest_fiscal_end": "2026-08-01",
+      "reason": "latest_quarter_before_window"
+    },
+    "NBIS": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": null,
+      "edgar_latest_periodic": null,
+      "reason": "no_quarterly_net_income"
+    },
+    "NVDA": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-08-26",
+      "edgar_latest_periodic": {
+        "filed": "2026-08-26",
+        "form": "10-Q",
+        "period": "2026-07-26"
+      },
+      "latest_available": "2026-08-26",
+      "latest_fiscal_end": "2026-07-26",
+      "reason": "latest_quarter_before_window"
+    },
+    "OKTA": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-08-27",
+      "edgar_latest_periodic": {
+        "filed": "2026-08-27",
+        "form": "10-Q",
+        "period": "2026-07-31"
+      },
+      "latest_available": "2026-08-27",
+      "latest_fiscal_end": "2026-07-31",
+      "reason": "latest_quarter_before_window"
+    },
+    "SNPS": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": "2026-08-26",
+      "edgar_latest_periodic": {
+        "filed": "2026-08-26",
+        "form": "10-Q",
+        "period": "2026-07-31"
+      },
+      "latest_available": "2026-08-26",
+      "latest_fiscal_end": "2026-07-31",
+      "reason": "latest_quarter_before_window"
+    },
+    "TSEM": {
+      "companyfacts_behind_edgar": false,
+      "companyfacts_latest_available": null,
+      "edgar_latest_periodic": null,
+      "reason": "no_quarterly_net_income"
+    }
+  },
+  "targets": [
+    "LRCX",
+    "APP",
+    "KMB",
+    "ADP",
+    "ROST",
+    "COST",
+    "STX",
+    "MU",
+    "WULF",
+    "AXTI"
+  ],
+  "universe_size": 3156,
+  "window_start": "2026-08-31"
+}
