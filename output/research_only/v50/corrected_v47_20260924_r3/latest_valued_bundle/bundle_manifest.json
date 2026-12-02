@@ -1,13 +1,13 @@
 {
-  "as_of": "2026-11-25",
+  "as_of": "2026-12-01",
   "broker_action_authorized": false,
-  "created_at": "2026-11-26T02:49:17+00:00",
+  "created_at": "2026-12-02T04:23:13+00:00",
   "files": {
-    "index_close_provenance.json": "b7b0d1b59288eed5c9837677d7876451ff1d208f549f7b7d8565e3b5e246f61d",
-    "nasdaq_index.csv": "3890917a87f7faef1da64869b42a2dd2cf76e82a0efdb973c91bdb1b95ec4145",
+    "index_close_provenance.json": "4c57cf4ae8e190535b6d0ad2ae96466cbf9891af74dad724e7d37b1c14df6756",
+    "nasdaq_index.csv": "d90c878f46c988d36c0f1278ae0793c2edb5d66b2e8666a59a858090fb9d3262",
     "provider_adjustments.csv": "c3dc76b51f76c933680a506de8e02b57791fca69da35cdb27ee3545b641ae640",
-    "qqq.csv": "4e380d8893f3fa1309ec0a166b365a048fb28c4ea57043e97fc550e3e4aeb738",
-    "qqq.provenance.json": "1eea3df761f74a7479c96bba738acd6cd771c911856f96c55b26905860af90be"
+    "qqq.csv": "5016ed2d1d620d08e7828ff6d4ed54676a54a274eb27efdd44883cb315c59cc5",
+    "qqq.provenance.json": "965e9f7aace4a87a2daceefeef7b76cfa1e1a56f26daf57ec08ece443bcb63cd"
   },
   "formal_financial_files_modified": false,
   "formal_market_files_modified": false,
@@ -34,10 +34,10 @@
   "mark_procedure": "v50r3-exposure-aware-mark",
   "market_refresh": {
     "index_refresh": {
-      "expected_session": "2026-11-25",
+      "expected_session": "2026-12-01",
       "fallback_used": true,
-      "historical_latest_date": "2026-11-24",
-      "index_file_sha256": "c274d1c17b192aceeef53519d297f61a53fa4d02419662b2fcb0e88b6b6235b6",
+      "historical_latest_date": "2026-11-30",
+      "index_file_sha256": "1059d706a75423e81f2dd64d23afa2baf1286be3951b0341416dea4e2bff97d6",
       "provenance_path": "output/research_only/v50/corrected_v47_20260924_r3/staging_work/market/index_close_provenance.json",
       "source": "nasdaq_official_closed_chart_info",
       "source_verified": true
@@ -64,7 +64,7 @@
       "counts": {
         "updated": 8
       },
-      "end": "2026-11-25",
+      "end": "2026-12-01",
       "failures": [],
       "provider_adjustments_path": "output/research_only/v50/corrected_v47_20260924_r3/staging_work/market/provider_adjustments.csv",
       "provider_adjustments_recorded": [],
@@ -104,65 +104,51 @@
       "TSLA",
       "WDAY"
     ],
-    "frozen_through": "2026-11-24",
-    "revised_frozen_rows": 1,
-    "revisions": {
-      "NASDAQ": {
-        "fresh_rows_appended": 1,
-        "frozen_rows_kept": 5761,
-        "frozen_through": "2026-11-24",
-        "revised_frozen_rows": 1,
-        "revised_sample": [
-          {
-            "close_fresh": 24429.88,
-            "close_frozen": 24429.89,
-            "date": "2026-11-18"
-          }
-        ]
-      }
-    },
+    "frozen_through": "2026-11-25",
+    "revised_frozen_rows": 0,
+    "revisions": {},
     "source": "output/research_only/v50/corrected_v47_20260924_r3/latest_valued_bundle"
   },
   "price_files": {
     "CRWD": {
       "file": "prices/crwd.csv",
-      "latest_date": "2026-11-25",
-      "sha256": "4295d306b353d6b4a4e5738094dacf867d9f1646a56c53e25b944fbfea36df99"
+      "latest_date": "2026-12-01",
+      "sha256": "642f25b69ce1b87b1d7c38577b070d909a9f8d79eb5890003657f311c7b9c363"
     },
     "ILMN": {
       "file": "prices/ilmn.csv",
-      "latest_date": "2026-11-25",
-      "sha256": "b4f0f6c2205718068b0dab436782edee0bb6ff1ee3b26be985019a566a1efc9c"
+      "latest_date": "2026-12-01",
+      "sha256": "044f87a56d592adc1026698e0b62b0d631b5c5df3e10da4bc6e7612752f4e0a8"
     },
     "OKTA": {
       "file": "prices/okta.csv",
-      "latest_date": "2026-11-25",
-      "sha256": "c5e8febd5e4fd4b558bec17a10d87222d90528f481da551f37e579fbf0f7d302"
+      "latest_date": "2026-12-01",
+      "sha256": "703608843371e839b7eb8de66e54181773929c58ea9cfefde1d07ded7bad8f38"
     },
     "PLTR": {
       "file": "prices/pltr.csv",
-      "latest_date": "2026-11-25",
-      "sha256": "a566c86fbc95f00e632cae3db85b066282b3bfd3a299f22613d6795bbe6de20b"
+      "latest_date": "2026-12-01",
+      "sha256": "26b98be357b5dc19d2c1085a97ec8b1b5c12cb15dfe9e6b1ee41b1ebd0b9c6b6"
     },
     "SHOP": {
       "file": "prices/shop.csv",
-      "latest_date": "2026-11-25",
-      "sha256": "35e4ab640a6a62b06489e07419eb5579c7d6cc37aae7acd7c048b289b53cce4e"
+      "latest_date": "2026-12-01",
+      "sha256": "b29398c16f6d77afa25ab5131ec7f2d0009a6f752e89945ee28a4c888e023c2f"
     },
     "SMCI": {
       "file": "prices/smci.csv",
-      "latest_date": "2026-11-25",
-      "sha256": "1aa6ee23dc76603b581b03c1572cfb60ecea6428489033ed202b0c9b9ee3ba1c"
+      "latest_date": "2026-12-01",
+      "sha256": "8613f9fd9d4b6be324b933333d03b94de05c2415b962eaffa444aaead6fe4455"
     },
     "TSLA": {
       "file": "prices/tsla.csv",
-      "latest_date": "2026-11-25",
-      "sha256": "0bda097cae531b6c4a44a796ca686b32b07ca619b7dca51ce1d46c4f7d7f230a"
+      "latest_date": "2026-12-01",
+      "sha256": "b3a54741234f0e001d616a5c6fa5b1f0e71e7daea8645b06396c397e737cc43c"
     },
     "WDAY": {
       "file": "prices/wday.csv",
-      "latest_date": "2026-11-25",
-      "sha256": "35fe30a682b0e42c1cbef7f91ccf637a3ec1ed1ba156220c03bc81b1835e5d33"
+      "latest_date": "2026-12-01",
+      "sha256": "d0e1cbdbf4c44c9340db1a83c7acc5cb62302e03f84ef90fc2f9c71b821b1603"
     }
   },
   "purpose": "MARK",
@@ -186,7 +172,7 @@
       "nasdaq_universe": "b08b5ab9abc34dbbb30ba679fc664a28dda012b0b7e0ac0d5818912523a81cf1"
     },
     "formal_market_files_modified": false,
-    "qqq_cutoff": "2026-11-25",
+    "qqq_cutoff": "2026-12-01",
     "shared_companyfacts_cache_modified": false
   },
   "schema_version": 2
