@@ -1,0 +1,110 @@
+{
+ "s": "2026-11-30",
+ "week_end": "2026-11-27",
+ "eligible": 2389,
+ "ranked": 1204,
+ "top300": 300,
+ "candidates": 299,
+ "with_mcap": 299,
+ "top300_without_long_chart": [],
+ "mcap_src_top20": {
+  "sec_shares": 20
+ },
+ "top20": [
+  "AAPL",
+  "NVDA",
+  "GOOGL",
+  "MSFT",
+  "AMZN",
+  "SPCX",
+  "META",
+  "AVGO",
+  "TSLA",
+  "WMT",
+  "MU",
+  "AMD",
+  "COST",
+  "PLTR",
+  "CSCO",
+  "PANW",
+  "INTC",
+  "AMAT",
+  "TXN",
+  "NFLX"
+ ],
+ "targets": {
+  "M1": [
+   "AAPL",
+   "NVDA",
+   "GOOGL",
+   "MSFT",
+   "AMZN",
+   "SPCX",
+   "META",
+   "AVGO",
+   "TSLA",
+   "WMT"
+  ],
+  "M2": [
+   "AAPL",
+   "NVDA",
+   "GOOGL",
+   "MSFT",
+   "AMZN"
+  ],
+  "M3": [
+   "PANW",
+   "COST",
+   "AAPL",
+   "WMT",
+   "MSFT"
+  ],
+  "M6": [
+   "AAPL",
+   "NVDA",
+   "GOOGL",
+   "MSFT",
+   "AMZN",
+   "SPCX",
+   "META",
+   "AVGO",
+   "TSLA",
+   "WMT"
+  ]
+ },
+ "predecessor_ciks": {
+  "1288776": 1652044,
+  "1649338": 1730168,
+  "1772757": 1883685,
+  "1058057": 1835632,
+  "6769": 1841666,
+  "1334814": 1617640
+ },
+ "candidates_without_companyfacts": 0,
+ "series_start_cut": {
+  "WMT": "2025-09-16",
+  "GM": "2026-08-14",
+  "FSLY": "2025-09-16",
+  "HLT": "2026-08-14",
+  "SHOP": "2024-12-17",
+  "KMB": "2025-02-18"
+ },
+ "real_close_split_corrected": {
+  "VIVK": 0.06666666666666667,
+  "TRUG": 0.2,
+  "SXTP": 0.14285714285714285
+ },
+ "real_close_unexplained": {},
+ "listing_snapshot": "nasdaqlisted_20261202T182620Z.txt",
+ "real_close_check": "checked",
+ "first_listed_recorded": [
+  "ANT",
+  "CLYD",
+  "GM",
+  "GUER",
+  "HLT",
+  "NLST",
+  "VRSA"
+ ],
+ "computed_utc": "2026-12-02T18:37:02+00:00"
+}

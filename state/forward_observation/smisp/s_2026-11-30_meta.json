@@ -1,0 +1,53 @@
+{
+ "s": "2026-11-30",
+ "week_end": "2026-11-27",
+ "base_names": 3187,
+ "eligible": 2389,
+ "with_prices": 2389,
+ "ranked": 1204,
+ "top300": 300,
+ "u300": 263,
+ "scored": 260,
+ "new_listings_in_u300": 2,
+ "u300_without_companyfacts": 0,
+ "mcap_missing": 4,
+ "rows_off_calendar": {},
+ "worst_2n": [
+  "AVAV",
+  "CRWV",
+  "ASTS",
+  "SNPS",
+  "KTOS",
+  "IONS",
+  "APLD",
+  "AAOI",
+  "CELH",
+  "AXON",
+  "LNT",
+  "XEL",
+  "TEM",
+  "SMCI",
+  "AEP",
+  "CSGP",
+  "FWONK",
+  "RKLB",
+  "ROP",
+  "EXC"
+ ],
+ "listing_snapshot": "nasdaqlisted_20261202T182620Z.txt",
+ "listing_timing": "after_signal",
+ "charts_no_data_in_window": [],
+ "chart_sources": {
+  "alpaca": 2388,
+  "yahoo": 1
+ },
+ "u300_chart_sources": {
+  "alpaca": 263
+ },
+ "computed_utc": "2026-12-02T18:35:08+00:00",
+ "base_sources": {
+  "frozen": 3029,
+  "new": 94,
+  "frozen_cik": 64
+ }
+}
