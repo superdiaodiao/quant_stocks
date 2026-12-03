@@ -155,7 +155,7 @@ edge. No early abandon rule. 36 months has low power for these high-tracking-err
 - B4 M6 mega-cap top 10, cap-weighted: 2 month(s) through 2026-12; cumulative excess vs ONEQ -0.96 pp; vs QQQ -0.58 pp; no verdict before month 24, verdict at month 36.
 - B4 LEV-B3 QQQ SMA200 1.5x / 1.0x (sector_lev B3): 3 month(s) through 2026-12; cumulative excess vs ONEQ -5.05 pp, t -1.56; vs constant 1.37x -1.00 pp, t -7.62; no verdict before month 24, verdict at month 36.
 - B4 V3 QQQ volatility target (long-run vol / 20-day vol, cap 1.5x): 3 month(s) through 2026-12; cumulative excess vs ONEQ -3.56 pp, t -1.19; vs constant ē to date +0.26 pp, t +0.88; no verdict before month 24, verdict at month 36.
-- B4 BT4b 90% QQQ + 10% BTC, monthly: 2 month(s) through 2026-12; cumulative excess vs ONEQ -2.33 pp; vs QQQ -2.08 pp; no verdict before month 24, verdict at month 36.
+- B4 BT4b 90% QQQ + 10% BTC, monthly: 2 month(s) through 2026-12; cumulative excess vs ONEQ -2.53 pp; vs QQQ -2.14 pp; no verdict before month 24, verdict at month 36.
 
 ### B4 M1 mega-cap top 10, equal weight
 
@@ -233,5 +233,5 @@ e = min(1.5, σLR / σ20) at each month end (σLR: std of every QQQ daily return
 | month | n | BTC weight (mean held) | BTC | strategy | ONEQ | QQQ | excess vs ONEQ (pp) | excess vs QQQ (pp) | IBIT variant (report only) | cum. excess vs ONEQ (pp) | t vs ONEQ | cum. excess vs QQQ (pp) | t vs QQQ | sessions | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-11 | 1 | 0.093 | -22.35% | -5.27% | -2.77% | -3.37% | -2.50 | -1.90 | -5.44% | -2.50 |  | -1.90 |  | 11-03..11-30 (19) | final |
-| 2026-12 | 2 | 0.082 | +0.14% | +1.64% | +1.43% | +1.80% | +0.21 | -0.16 | +1.96% | -2.33 |  | -2.08 |  | 12-01..12-01 (1) | provisional |
+| 2026-12 | 2 | 0.091 | -1.14% | +1.00% | +1.01% | +1.23% | -0.01 | -0.23 | +1.30% | -2.53 |  | -2.14 |  | 12-01..12-02 (2) | provisional |
 <!-- table:BT4b:end -->

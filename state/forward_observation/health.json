@@ -49,7 +49,7 @@
    "status": "warn"
   },
   {
-   "message": "16 B4 series fresh for the session 2026-12-02 (BTC through 2026-12-01)",
+   "message": "16 B4 series fresh for the session 2026-12-02 (BTC through 2026-12-02)",
    "name": "b4_data_freshness",
    "status": "ok"
   },
@@ -63,12 +63,12 @@
     "BTC 2026-11-13: Bitstamp close differs from coinbase by 6.41%",
     "BTC 2026-11-14: day return differs from coinbase by 6.03 points"
    ],
-   "message": "14 series vs alpaca, yahoo: 672 days agree (closes within 0.2%; day total returns within 1%); 2 large move(s) confirmed; BTC vs coinbase (58 days); 2 BTC failure(s), 0 BTC warning(s)",
+   "message": "14 series vs alpaca, yahoo: 672 days agree (closes within 0.2%; day total returns within 1%); 2 large move(s) confirmed; BTC vs coinbase (59 days); 2 BTC failure(s), 0 BTC warning(s)",
    "name": "b4_vendor_agreement",
    "status": "fail"
   },
   {
-   "message": "B4 rules recomputed: LEV-B3 28 decision(s), state off, V3 3 month-end decision(s), BT4b 1 rebalance(s), M1 2 rebalance(s), M2 2 rebalance(s), M3 2 rebalance(s), M6 2 rebalance(s)",
+   "message": "B4 rules recomputed: LEV-B3 28 decision(s), state off, V3 3 month-end decision(s), BT4b 2 rebalance(s), M1 2 rebalance(s), M2 2 rebalance(s), M3 2 rebalance(s), M6 2 rebalance(s)",
    "name": "b4_rules",
    "status": "ok"
   },
@@ -98,7 +98,7 @@
   "B2 RSI2 at the 12-02 close: 68.8 (entry level 2.3, exit level 60.6)",
   "LEV-B3: SMA200 state off at the 12-02 close (QQQ -2.6% vs its SMA200; on above +2%, off below -2%)",
   "V3: min(1.5, sigma_LR / sigma_20) at the 12-02 close 0.560 (decided at the month end)",
-  "BT4b: BTC weight 0.082 at the 12-01 close (rebalanced to 10% at the close after each month end)",
+  "BT4b: BTC weight 0.100 at the 12-02 close (rebalanced to 10% at the close after each month end)",
   "mega-cap: next signal at the month's last session (computed by the next session's run)"
  ],
  "schema": 2,
