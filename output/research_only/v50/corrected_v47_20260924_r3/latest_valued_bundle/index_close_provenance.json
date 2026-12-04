@@ -1,19 +1,5 @@
 {
-  "index_file_sha256": "e5ecfea786050225dc2d01a40668db438ecd4b59155529c97eab8a84609ceea7",
-  "records": {
-    "2026-12-02": {
-      "chart_time_as_of": "Dec 2, 2026",
-      "close": 24689.01,
-      "date": "2026-12-02",
-      "last_trade_timestamp": "Dec 2, 2026",
-      "market_status": "Closed",
-      "payload_sha256": "7cb6ba4c1546c074d0fc905dedc2bde1718f51b2742a27fc2fef14efafc35340",
-      "source": "nasdaq_official_closed_chart_info",
-      "source_urls": {
-        "chart": "https://api.nasdaq.com/api/quote/COMP/chart?assetclass=index",
-        "info": "https://api.nasdaq.com/api/quote/COMP/info?assetclass=index"
-      }
-    }
-  },
+  "index_file_sha256": "e350230f3733c2574e6e5da154bd0831e6fddda91378ac3f4a1c85349358c191",
+  "records": {},
   "schema_version": 1
 }
