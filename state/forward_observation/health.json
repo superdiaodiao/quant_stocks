@@ -6,22 +6,22 @@
    "status": "ok"
   },
   {
-   "message": "all 30 series end at the last completed session 2026-12-09",
+   "message": "all 30 series end at the last completed session 2026-12-10",
    "name": "data_freshness",
    "status": "ok"
   },
   {
-   "message": "30 series clean from 2026-08-28 to 2026-12-09 (sessions, positive prices, day moves within the frozen bounds)",
+   "message": "30 series clean from 2026-08-28 to 2026-12-10 (sessions, positive prices, day moves within the frozen bounds)",
    "name": "data_integrity",
    "status": "ok"
   },
   {
-   "message": "30 series vs alpaca, yahoo: 1980 days agree (closes within 0.2%, B3 shorts 0.5%; day total returns within 1%)",
+   "message": "30 series vs alpaca, yahoo: 2020 days agree (closes within 0.2%, B3 shorts 0.5%; day total returns within 1%)",
    "name": "vendor_agreement",
    "status": "ok"
   },
   {
-   "message": "runner trades match the independent rules: B1 13 trade(s), SEL-A 2 trade(s), SEL-P 2 trade(s)",
+   "message": "runner trades match the independent rules: B1 14 trade(s), SEL-A 2 trade(s), SEL-P 2 trade(s)",
    "name": "signal_consistency",
    "status": "ok"
   },
@@ -31,7 +31,7 @@
    "status": "ok"
   },
   {
-   "message": "2 signal file(s) valid (2026-10-30, 2026-11-30); B3 line through 2026-12-09",
+   "message": "2 signal file(s) valid (2026-10-30, 2026-11-30); B3 line through 2026-12-10",
    "name": "b3_signal",
    "status": "ok"
   },
@@ -49,22 +49,22 @@
    "status": "warn"
   },
   {
-   "message": "16 B4 series fresh for the session 2026-12-09 (BTC through 2026-12-09)",
+   "message": "16 B4 series fresh for the session 2026-12-10 (BTC through 2026-12-10)",
    "name": "b4_data_freshness",
    "status": "ok"
   },
   {
-   "message": "15 B4 series clean to 2026-12-09 (QLD / IBIT from 2026-08-28, held mega-caps from 2026-10-30)",
+   "message": "15 B4 series clean to 2026-12-10 (QLD / IBIT from 2026-08-28, held mega-caps from 2026-10-30)",
    "name": "b4_data_integrity",
    "status": "ok"
   },
   {
-   "message": "14 series vs alpaca, yahoo: 752 days agree (closes within 0.2%; day total returns within 1%); BTC vs coinbase (66 days)",
+   "message": "14 series vs alpaca, yahoo: 768 days agree (closes within 0.2%; day total returns within 1%); BTC vs coinbase (67 days)",
    "name": "b4_vendor_agreement",
    "status": "ok"
   },
   {
-   "message": "B4 rules recomputed: LEV-B3 33 decision(s), state off, V3 3 month-end decision(s), BT4b 2 rebalance(s), M1 2 rebalance(s), M2 2 rebalance(s), M3 2 rebalance(s), M6 2 rebalance(s)",
+   "message": "B4 rules recomputed: LEV-B3 34 decision(s), state off, V3 3 month-end decision(s), BT4b 2 rebalance(s), M1 2 rebalance(s), M2 2 rebalance(s), M3 2 rebalance(s), M6 2 rebalance(s)",
    "name": "b4_rules",
    "status": "ok"
   },
@@ -84,22 +84,22 @@
    "status": "ok"
   }
  ],
- "data_end": "2026-12-09",
+ "data_end": "2026-12-10",
  "host": "actions",
- "last_run_session": "2026-12-09",
+ "last_run_session": "2026-12-10",
  "next_session": [
-  "B1 MSFT: open since 12-07 (holding day 3 of 20; sell limit resting)",
-  "B1 NVDA: open since 12-07 (holding day 3 of 20; sell limit resting)",
-  "B1 TSLA: close <= 0.9 x SMA20 at the 12-09 close: buy at the next open",
-  "B1 AMD: open since 11-23 (holding day 12 of 20; sell limit resting)",
-  "B2 RSI2 at the 12-09 close: 60.2 (entry level 2.3, exit level 60.6)",
-  "LEV-B3: SMA200 state off at the 12-09 close (QQQ -4.6% vs its SMA200; on above +2%, off below -2%)",
-  "V3: min(1.5, sigma_LR / sigma_20) at the 12-09 close 0.654 (decided at the month end)",
-  "BT4b: BTC weight 0.083 at the 12-09 close (rebalanced to 10% at the close after each month end)",
+  "B1 MSFT: open since 12-07 (holding day 4 of 20; sell limit resting)",
+  "B1 NVDA: open since 12-07 (holding day 4 of 20; sell limit resting)",
+  "B1 TSLA: open since 12-10 (holding day 1 of 20; sell limit resting)",
+  "B1 AMD: open since 11-23 (holding day 13 of 20; sell limit resting)",
+  "B2 RSI2 at the 12-10 close: 13.6 (entry level 2.3, exit level 60.6)",
+  "LEV-B3: SMA200 state off at the 12-10 close (QQQ -7.7% vs its SMA200; on above +2%, off below -2%)",
+  "V3: min(1.5, sigma_LR / sigma_20) at the 12-10 close 0.649 (decided at the month end)",
+  "BT4b: BTC weight 0.088 at the 12-10 close (rebalanced to 10% at the close after each month end)",
   "mega-cap: next signal at the month's last session (computed by the next session's run)"
  ],
  "schema": 2,
- "session": "2026-12-09",
+ "session": "2026-12-10",
  "sources": {
   "cross_check": "on",
   "stored": "tiingo"
