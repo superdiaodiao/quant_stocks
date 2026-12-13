@@ -42,7 +42,7 @@ helper=(python3 "$project_dir/scripts/data_backup_manifest.py")
 # borrow-fees and forward-observation are live, mutable caches: their
 # releases are dated snapshots.
 special_datasets=(reversal-v1 reversal-v2 reversal-v2-1 reversal-v2-fill reversal-v2-1-alpaca
-                  stocks-data research-outputs)
+                  stocks-data research-outputs data-provenance)
 # Directories under research_cache/ that the special datasets already cover,
 # or that live in git.
 covered_cache_dirs=" reversal_2012_2026 reversal_2012_2026_v2 reversal_2012_2026_v2_1 \
@@ -101,6 +101,10 @@ dataset_spec() {
         stocks-data)
             printf '%s\t%s\n' "$data_root" cleaned_stocks_data
             printf '%s\t%s\n' "$data_root" stocks_list_dir ;;
+        data-provenance)
+            # Git-ignored audit evidence of the data release (SEC caches,
+            # companyfacts manifests); docs/data_release.md cites its files.
+            printf '%s\t%s\n' "$data_root" output/data_provenance ;;
         research-outputs)
             # Research outputs that are not in git (untracked or ignored).
             git -C "$project_dir" ls-files -z --others -- output/research_only \
