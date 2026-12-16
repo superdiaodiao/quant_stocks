@@ -16,7 +16,7 @@
    "status": "ok"
   },
   {
-   "message": "30 series vs alpaca, yahoo: 2140 days agree (closes within 0.2%, B3 shorts 0.5%; day total returns within 1%)",
+   "message": "30 series vs alpaca, yahoo: 2110 days agree (closes within 0.2%, B3 shorts 0.5%; day total returns within 1%)",
    "name": "vendor_agreement",
    "status": "ok"
   },
@@ -49,7 +49,7 @@
    "status": "warn"
   },
   {
-   "message": "16 B4 series fresh for the session 2026-12-15 (BTC through 2026-12-14)",
+   "message": "16 B4 series fresh for the session 2026-12-15 (BTC through 2026-12-15)",
    "name": "b4_data_freshness",
    "status": "ok"
   },
@@ -59,7 +59,7 @@
    "status": "ok"
   },
   {
-   "message": "14 series vs alpaca, yahoo: 816 days agree (closes within 0.2%; day total returns within 1%); BTC vs coinbase (71 days)",
+   "message": "14 series vs alpaca, yahoo: 802 days agree (closes within 0.2%; day total returns within 1%); BTC vs coinbase (72 days)",
    "name": "b4_vendor_agreement",
    "status": "ok"
   },
@@ -94,7 +94,7 @@
   "B2 RSI2 at the 12-15 close: 16.3 (entry level 2.3, exit level 60.5)",
   "LEV-B3: SMA200 state off at the 12-15 close (QQQ -8.6% vs its SMA200; on above +2%, off below -2%)",
   "V3: min(1.5, sigma_LR / sigma_20) at the 12-15 close 0.655 (decided at the month end)",
-  "BT4b: BTC weight 0.084 at the 12-14 close (rebalanced to 10% at the close after each month end)",
+  "BT4b: BTC weight 0.083 at the 12-15 close (rebalanced to 10% at the close after each month end)",
   "mega-cap: next signal at the month's last session (computed by the next session's run)"
  ],
  "schema": 2,
