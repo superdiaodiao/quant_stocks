@@ -3,7 +3,7 @@
   "ticker": "QQQ",
   "nasdaq_source": "Nasdaq public historical API",
   "dividend_source": "Nasdaq public dividend API",
-  "retrieved_at_utc": "2026-12-16T06:32:27.437376+00:00",
+  "retrieved_at_utc": "2026-12-17T05:48:51.510742+00:00",
   "dividend_payload_sha256": "1fcc085fdc99b9a8265375a610697c7b24a92849cf2e4e02bd3e057f52f6a928",
   "dividend_rows": 58,
   "minimum_dividend_date": "2012-06-15",
