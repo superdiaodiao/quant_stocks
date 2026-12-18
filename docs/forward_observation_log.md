@@ -40,11 +40,11 @@ The B3 table (S-MISP short overlay) has its own columns and evaluation; they are
 
 ## Status
 
-- As-of date of the last run: 2026-12-16; data through: 2026-12-16.
-- B1 S3-Yb (U18 basket): 3 month(s) through 2026-12; cumulative excess vs H_match +0.06 pp, monthly-excess t +0.31; no verdict before month 24, verdict at month 36.
-- B2 SEL-A (QQQ, config 29876): 3 month(s) through 2026-12; cumulative excess vs H_match -0.35 pp, monthly-excess t -0.62; no verdict before month 24, verdict at month 36.
-- B2 SEL-P (QQQ, config 29916): 3 month(s) through 2026-12; cumulative excess vs H_match -0.35 pp, monthly-excess t -0.62; no verdict before month 24, verdict at month 36.
-- B3 S-MISP short overlay (N=10, k=20%, MN): 2 month(s) through 2026-12; cumulative excess vs ONEQ +2.82 pp; no verdict before month 24, verdict at month 36.
+- As-of date of the last run: 2026-12-17; data through: 2026-12-17.
+- B1 S3-Yb (U18 basket): 3 month(s) through 2026-12; cumulative excess vs H_match +0.02 pp, monthly-excess t +0.09; no verdict before month 24, verdict at month 36.
+- B2 SEL-A (QQQ, config 29876): 3 month(s) through 2026-12; cumulative excess vs H_match -0.47 pp, monthly-excess t -0.85; no verdict before month 24, verdict at month 36.
+- B2 SEL-P (QQQ, config 29916): 3 month(s) through 2026-12; cumulative excess vs H_match -0.47 pp, monthly-excess t -0.85; no verdict before month 24, verdict at month 36.
+- B3 S-MISP short overlay (N=10, k=20%, MN): 2 month(s) through 2026-12; cumulative excess vs ONEQ +2.59 pp; no verdict before month 24, verdict at month 36.
 
 ## B1 S3-Yb (U18 basket)
 
@@ -55,7 +55,7 @@ Rule: config `S3-Yb`, stock parameters (`scripts/research_selective_t.py`).
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-10 | 1 | INTC 10-14→open; AMD 10-19→open; META 10-23→open; GOOGL 10-30→open | -4.58% | -3.99% | -4.49% | 0.750 | -6.65% | -0.09 | -0.09 |  | 10-13..10-30 (14) | final |
 | 2026-11 | 2 | INTC 10-14→11-10 -41.67% time; AMD 10-19→11-12 +5.92% tgt; META 10-23→11-13 +0.28% tgt; GOOGL 10-30→11-12 +5.92% tgt; AVGO 11-06→11-10 +5.92% tgt; CSCO 11-06→11-12 +5.92% tgt; NVDA 11-06→open; INTC 11-11→open; AMD 11-23→open; QCOM 11-23→11-25 +1.90% tgt; TSLA 11-23→11-23 +2.61% tgt | -0.49% | -0.67% | -0.64% | 0.759 | -3.74% | +0.15 | +0.05 |  | 11-02..11-30 (20) | final |
-| 2026-12 | 3 | NVDA 11-06→12-04 -27.43% time; INTC 11-11→12-09 -6.77% time; AMD 11-23→open; MSFT 12-07→open; NVDA 12-07→open; TSLA 12-10→12-14 +5.92% tgt | -2.55% | -2.47% | -2.55% | 0.759 | -4.18% | +0.01 | +0.06 | +0.31 | 12-01..12-16 (12) | provisional |
+| 2026-12 | 3 | NVDA 11-06→12-04 -27.43% time; INTC 11-11→12-09 -6.77% time; AMD 11-23→12-17 +5.92% tgt; MSFT 12-07→open; NVDA 12-07→12-17 +5.91% tgt; TSLA 12-10→12-14 +5.92% tgt | +0.68% | +0.48% | +0.71% | 0.759 | -0.06% | -0.04 | +0.02 | +0.09 | 12-01..12-17 (13) | provisional |
 <!-- table:B1:end -->
 
 ## B2 SEL-A (QQQ, config 29876)
@@ -67,7 +67,7 @@ Rule: config 29876 `RSI2 p2 B OPP H10 1/2 res25 ALL` (`scripts/research_t_grid.p
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-10 | 1 | 10-19→10-22 -0.89% tgt | -5.76% | -5.57% | -5.88% | 0.787 | -6.65% | +0.12 | +0.12 |  | 10-13..10-30 (14) | final |
 | 2026-11 | 2 | 11-23→11-24 -2.49% tgt | -3.95% | -3.42% | -3.41% | 0.757 | -3.74% | -0.54 | -0.40 |  | 11-02..11-30 (20) | final |
-| 2026-12 | 3 | none | -2.12% | -2.11% | -2.16% | 0.748 | -4.18% | +0.04 | -0.35 | -0.62 | 12-01..12-16 (12) | provisional |
+| 2026-12 | 3 | none | +1.02% | +1.01% | +1.10% | 0.748 | -0.06% | -0.08 | -0.47 | -0.85 | 12-01..12-17 (13) | provisional |
 <!-- table:SEL-A:end -->
 
 ## B2 SEL-P (QQQ, config 29916)
@@ -79,7 +79,7 @@ Rule: config 29916 `RSI2 p2 B OPP H20 1 res25 ALL` (`scripts/research_t_grid.py`
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-10 | 1 | 10-19→10-22 -0.89% tgt | -5.76% | -5.57% | -5.88% | 0.787 | -6.65% | +0.12 | +0.12 |  | 10-13..10-30 (14) | final |
 | 2026-11 | 2 | 11-23→11-24 -2.49% tgt | -3.95% | -3.42% | -3.41% | 0.757 | -3.74% | -0.54 | -0.40 |  | 11-02..11-30 (20) | final |
-| 2026-12 | 3 | none | -2.12% | -2.11% | -2.16% | 0.748 | -4.18% | +0.04 | -0.35 | -0.62 | 12-01..12-16 (12) | provisional |
+| 2026-12 | 3 | none | +1.02% | +1.01% | +1.10% | 0.748 | -0.06% | -0.08 | -0.47 | -0.85 | 12-01..12-17 (13) | provisional |
 <!-- table:SEL-P:end -->
 
 ## B3 S-MISP short overlay (N=10, k=20%, MN)
@@ -113,7 +113,7 @@ The registered tiered borrow fee is the rule; the IBKR fees are report only.
 | month | n | shorts (after the month's rebalance) | strategy | QQQ | ONEQ | excess vs ONEQ (pp) | short leg (holding period) | short leg − QQQ (pp) | IBKR fee mean / max (%/yr) | unborrowable / not in IBKR file | strategy at IBKR fees | cum. excess vs ONEQ (pp) | t | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-11 | 1 | AAOI APLD ASTS AVAV CELH CRWV IONS KTOS RGTI SMCI | -0.52% | -3.37% | -2.77% | +2.25 | -11.22% (11-02→12-01) | -9.60 | no snapshot | none | -0.52% | +2.25 |  | final |
-| 2026-12 | 2 | AAOI APLD ASTS AVAV AXON CELH CRWV IONS KTOS SMCI | -3.51% | -2.92% | -4.18% | +0.66 | -4.84% (12-01→12-16) | -0.21 | no snapshot | none | -3.51% | +2.82 |  | provisional |
+| 2026-12 | 2 | AAOI APLD ASTS AVAV AXON CELH CRWV IONS KTOS SMCI | +0.28% | +1.40% | -0.06% | +0.34 | +1.17% (12-01→12-17) | +1.56 | no snapshot | none | +0.28% | +2.59 |  | provisional |
 <!-- table:B3:end -->
 
 ## B4: seven candidates added 2026-10-24
@@ -148,14 +148,14 @@ edge. No early abandon rule. 36 months has low power for these high-tracking-err
 
 ### B4 status
 
-- As-of date of the B4 run: 2026-12-16.
-- B4 M1 mega-cap top 10, equal weight: 2 month(s) through 2026-12; cumulative excess vs ONEQ +1.09 pp; vs QQQ +0.44 pp; no verdict before month 24, verdict at month 36.
-- B4 M2 mega-cap top 5, equal weight: 2 month(s) through 2026-12; cumulative excess vs ONEQ -5.48 pp; vs QQQ -6.12 pp; no verdict before month 24, verdict at month 36.
-- B4 M3 mega-cap top 20, best 5 by 6-month momentum: 2 month(s) through 2026-12; cumulative excess vs ONEQ +3.39 pp; vs QQQ +2.74 pp; no verdict before month 24, verdict at month 36.
-- B4 M6 mega-cap top 10, cap-weighted: 2 month(s) through 2026-12; cumulative excess vs ONEQ -2.95 pp; vs QQQ -3.59 pp; no verdict before month 24, verdict at month 36.
-- B4 LEV-B3 QQQ SMA200 1.5x / 1.0x (sector_lev B3): 3 month(s) through 2026-12; cumulative excess vs ONEQ -3.87 pp, t -0.98; vs constant 1.37x +0.54 pp, t +0.38; no verdict before month 24, verdict at month 36.
-- B4 V3 QQQ volatility target (long-run vol / 20-day vol, cap 1.5x): 3 month(s) through 2026-12; cumulative excess vs ONEQ -0.74 pp, t -0.12; vs constant ē to date +2.26 pp, t +0.99; no verdict before month 24, verdict at month 36.
-- B4 BT4b 90% QQQ + 10% BTC, monthly: 2 month(s) through 2026-12; cumulative excess vs ONEQ -3.43 pp; vs QQQ -4.07 pp; no verdict before month 24, verdict at month 36.
+- As-of date of the B4 run: 2026-12-17.
+- B4 M1 mega-cap top 10, equal weight: 2 month(s) through 2026-12; cumulative excess vs ONEQ +1.12 pp; vs QQQ +0.30 pp; no verdict before month 24, verdict at month 36.
+- B4 M2 mega-cap top 5, equal weight: 2 month(s) through 2026-12; cumulative excess vs ONEQ -5.50 pp; vs QQQ -6.32 pp; no verdict before month 24, verdict at month 36.
+- B4 M3 mega-cap top 20, best 5 by 6-month momentum: 2 month(s) through 2026-12; cumulative excess vs ONEQ +1.00 pp; vs QQQ +0.18 pp; no verdict before month 24, verdict at month 36.
+- B4 M6 mega-cap top 10, cap-weighted: 2 month(s) through 2026-12; cumulative excess vs ONEQ -2.88 pp; vs QQQ -3.70 pp; no verdict before month 24, verdict at month 36.
+- B4 LEV-B3 QQQ SMA200 1.5x / 1.0x (sector_lev B3): 3 month(s) through 2026-12; cumulative excess vs ONEQ -3.90 pp, t -0.89; vs constant 1.37x -0.80 pp, t -4.19; no verdict before month 24, verdict at month 36.
+- B4 V3 QQQ volatility target (long-run vol / 20-day vol, cap 1.5x): 3 month(s) through 2026-12; cumulative excess vs ONEQ -2.41 pp, t -0.56; vs constant ē to date +0.47 pp, t +0.93; no verdict before month 24, verdict at month 36.
+- B4 BT4b 90% QQQ + 10% BTC, monthly: 2 month(s) through 2026-12; cumulative excess vs ONEQ -3.62 pp; vs QQQ -4.44 pp; no verdict before month 24, verdict at month 36.
 
 ### B4 M1 mega-cap top 10, equal weight
 
@@ -165,7 +165,7 @@ Top 10 Nasdaq common stocks by point-in-time market cap (one class per company),
 | month | n | holdings after the month's rebalance | strategy | ONEQ | QQQ | excess vs ONEQ (pp) | excess vs QQQ (pp) | cum. excess vs ONEQ (pp) | t vs ONEQ | cum. excess vs QQQ (pp) | t vs QQQ | sessions | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-11 | 1 | AAPL NVDA MSFT GOOGL AMZN SPCX AVGO META TSLA MU | -2.09% | -2.77% | -3.37% | +0.68 | +1.28 | +0.68 |  | +1.28 |  | 11-03..11-30 (19) | final |
-| 2026-12 | 2 | AAPL NVDA GOOGL MSFT AMZN SPCX META AVGO TSLA WMT | -3.73% | -4.18% | -2.92% | +0.45 | -0.81 | +1.09 |  | +0.44 |  | 12-01..12-16 (12) | provisional |
+| 2026-12 | 2 | AAPL NVDA GOOGL MSFT AMZN SPCX META AVGO TSLA WMT | +0.39% | -0.06% | +1.40% | +0.45 | -1.02 | +1.12 |  | +0.30 |  | 12-01..12-17 (13) | provisional |
 <!-- table:M1:end -->
 
 ### B4 M2 mega-cap top 5, equal weight
@@ -176,7 +176,7 @@ Top 5 by point-in-time market cap, equal weight. Signal at each month's last ses
 | month | n | holdings after the month's rebalance | strategy | ONEQ | QQQ | excess vs ONEQ (pp) | excess vs QQQ (pp) | cum. excess vs ONEQ (pp) | t vs ONEQ | cum. excess vs QQQ (pp) | t vs QQQ | sessions | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-11 | 1 | AAPL NVDA MSFT GOOGL AMZN | -2.48% | -2.77% | -3.37% | +0.29 | +0.89 | +0.29 |  | +0.89 |  | 11-03..11-30 (19) | final |
-| 2026-12 | 2 | AAPL NVDA GOOGL MSFT AMZN | -10.08% | -4.18% | -2.92% | -5.90 | -7.16 | -5.48 |  | -6.12 |  | 12-01..12-16 (12) | provisional |
+| 2026-12 | 2 | AAPL NVDA GOOGL MSFT AMZN | -6.00% | -0.06% | +1.40% | -5.94 | -7.41 | -5.50 |  | -6.32 |  | 12-01..12-17 (13) | provisional |
 <!-- table:M2:end -->
 
 ### B4 M3 mega-cap top 20, best 5 by 6-month momentum
@@ -187,7 +187,7 @@ Among the top 20 by market cap, the 5 with the best 126-session total return, eq
 | month | n | holdings after the month's rebalance | strategy | ONEQ | QQQ | excess vs ONEQ (pp) | excess vs QQQ (pp) | cum. excess vs ONEQ (pp) | t vs ONEQ | cum. excess vs QQQ (pp) | t vs QQQ | sessions | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-11 | 1 | PANW MU AMD PLTR MSFT | -4.00% | -2.77% | -3.37% | -1.23 | -0.63 | -1.23 |  | -0.63 |  | 11-03..11-30 (19) | final |
-| 2026-12 | 2 | PANW COST AAPL WMT MSFT | +0.58% | -4.18% | -2.92% | +4.76 | +3.50 | +3.39 |  | +2.74 |  | 12-01..12-16 (12) | provisional |
+| 2026-12 | 2 | PANW COST AAPL WMT MSFT | +2.26% | -0.06% | +1.40% | +2.32 | +0.85 | +1.00 |  | +0.18 |  | 12-01..12-17 (13) | provisional |
 <!-- table:M3:end -->
 
 ### B4 M6 mega-cap top 10, cap-weighted
@@ -198,7 +198,7 @@ Top 10 by market cap, weighted by market cap (a sanity line: should track QQQ). 
 | month | n | holdings after the month's rebalance | strategy | ONEQ | QQQ | excess vs ONEQ (pp) | excess vs QQQ (pp) | cum. excess vs ONEQ (pp) | t vs ONEQ | cum. excess vs QQQ (pp) | t vs QQQ | sessions | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-11 | 1 | AAPL NVDA MSFT GOOGL AMZN SPCX AVGO META TSLA MU | -3.02% | -2.77% | -3.37% | -0.25 | +0.35 | -0.25 |  | +0.35 |  | 11-03..11-30 (19) | final |
-| 2026-12 | 2 | AAPL NVDA GOOGL MSFT AMZN SPCX META AVGO TSLA WMT | -6.97% | -4.18% | -2.92% | -2.79 | -4.05 | -2.95 |  | -3.59 |  | 12-01..12-16 (12) | provisional |
+| 2026-12 | 2 | AAPL NVDA GOOGL MSFT AMZN SPCX META AVGO TSLA WMT | -2.77% | -0.06% | +1.40% | -2.71 | -4.18 | -2.88 |  | -3.70 |  | 12-01..12-17 (13) | provisional |
 <!-- table:M6:end -->
 
 ### B4 LEV-B3 QQQ SMA200 1.5x / 1.0x (sector_lev B3)
@@ -210,7 +210,7 @@ QQQ adjusted close vs its 200-session SMA with a 2% band: on (above 1.02 × SMA)
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-10 | 1 | on | 1.502 | -4.61% | -4.21% | -0.41 | -2.81% | -3.05% | -1.80 | -1.80 |  | -0.41 |  | 10-27..10-30 (4) | final |
 | 2026-11 | 2 | off (→off 11-05) | 1.124 | -7.37% | -7.10% | -0.26 | -3.74% | -4.68% | -3.63 | -5.20 |  | -0.63 |  | 11-02..11-30 (20) | final |
-| 2026-12 | 3 | off | 1.000 | -2.92% | -4.22% | +1.30 | -4.18% | -2.92% | +1.26 | -3.87 | -0.98 | +0.54 | +0.38 | 12-01..12-16 (12) | provisional |
+| 2026-12 | 3 | off | 1.000 | +1.40% | +1.58% | -0.18 | -0.06% | +1.40% | +1.47 | -3.90 | -0.89 | -0.80 | -4.19 | 12-01..12-17 (13) | provisional |
 <!-- table:LEV-B3:end -->
 
 ### B4 V3 QQQ volatility target (long-run vol / 20-day vol, cap 1.5x)
@@ -222,7 +222,7 @@ e = min(1.5, σLR / σ20) at each month end (σLR: std of every QQQ daily return
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-10 | 1 | 1.500 → 1.187 | 1.502 | -4.61% | -4.62% | 1.502 | +0.01 | -2.81% | -3.05% | -1.80 | -1.80 |  | +0.01 |  | 10-27..10-30 (4) | final |
 | 2026-11 | 2 | 1.187 → 0.563 | 1.197 | -6.34% | -6.31% | 1.248 | -0.03 | -3.74% | -4.68% | -2.60 | -4.21 |  | -0.02 |  | 11-02..11-30 (20) | final |
-| 2026-12 | 3 | 0.563 | 0.607 | -0.49% | -3.04% | 1.034 | +2.55 | -4.18% | -2.92% | +3.69 | -0.74 | -0.12 | +2.26 | +0.99 | 12-01..12-16 (12) | provisional |
+| 2026-12 | 3 | 0.563 | 0.602 | +1.96% | +1.41% | 1.021 | +0.55 | -0.06% | +1.40% | +2.02 | -2.41 | -0.56 | +0.47 | +0.93 | 12-01..12-17 (13) | provisional |
 <!-- table:V3:end -->
 
 ### B4 BT4b 90% QQQ + 10% BTC, monthly
@@ -233,5 +233,5 @@ e = min(1.5, σLR / σ20) at each month end (σLR: std of every QQQ daily return
 | month | n | BTC weight (mean held) | BTC | strategy | ONEQ | QQQ | excess vs ONEQ (pp) | excess vs QQQ (pp) | IBIT variant (report only) | cum. excess vs ONEQ (pp) | t vs ONEQ | cum. excess vs QQQ (pp) | t vs QQQ | sessions | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-11 | 1 | 0.093 | -22.35% | -5.27% | -2.77% | -3.37% | -2.50 | -1.90 | -5.44% | -2.50 |  | -1.90 |  | 11-03..11-30 (19) | final |
-| 2026-12 | 2 | 0.086 | -26.14% | -5.27% | -4.18% | -2.92% | -1.09 | -2.35 | -5.11% | -3.43 |  | -4.07 |  | 12-01..12-16 (12) | provisional |
+| 2026-12 | 2 | 0.086 | -24.80% | -1.25% | -0.06% | +1.40% | -1.19 | -2.65 | -0.83% | -3.62 |  | -4.44 |  | 12-01..12-17 (13) | provisional |
 <!-- table:BT4b:end -->
