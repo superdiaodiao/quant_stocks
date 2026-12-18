@@ -16,7 +16,7 @@
    "status": "ok"
   },
   {
-   "message": "30 series vs alpaca, yahoo: 2215 days agree (closes within 0.2%, B3 shorts 0.5%; day total returns within 1%)",
+   "message": "30 series vs alpaca, yahoo: 2220 days agree (closes within 0.2%, B3 shorts 0.5%; day total returns within 1%)",
    "name": "vendor_agreement",
    "status": "ok"
   },
@@ -59,7 +59,7 @@
    "status": "ok"
   },
   {
-   "message": "14 series vs alpaca, yahoo: 844 days agree (closes within 0.2%; day total returns within 1%); BTC vs coinbase (74 days)",
+   "message": "14 series vs alpaca, yahoo: 848 days agree (closes within 0.2%; day total returns within 1%); BTC vs coinbase (74 days)",
    "name": "b4_vendor_agreement",
    "status": "ok"
   },
